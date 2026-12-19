@@ -1,0 +1,8 @@
+.godot/
+build/
+assets/*.wav
+assets/noto.ttf
+godot
+godot.zip
+templates.tpz
+templates_tmp/
