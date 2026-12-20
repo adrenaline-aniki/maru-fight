@@ -13,3 +13,5 @@ Godot 4.3製の2D対戦格闘ゲーム試作。マル vs 影マル、2本先取�
 - `main.gd` 1ファイルにゲームロジック・描画・タッチ操作・CPU AIを実装（スプライトはコード描画）
 - 効果音は `tools/gen_assets.py` で生成、日本語フォント（Noto Sans JP）はビルド時に取得
 - `main` ブランチへpushすると GitHub Actions がWeb書き出しして GitHub Pages へ自動デプロイ
+
+公開URL: https://adrenaline-aniki.github.io/maru-fight/
